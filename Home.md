@@ -4,8 +4,6 @@
 
 Esta es la documentación técnica sobre la app.
 
-Debe haber: introducción, requisitos mínimos, diagrama UML, diagrama E-R
-
 **Índice:**
 
 - [Requisitos mínimos](Requisitos-mínimos)
