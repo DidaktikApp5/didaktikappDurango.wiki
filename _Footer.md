@@ -1,3 +1,2 @@
-Reto DidaktikApp | Grupo 5 | 2025
-
-![logo-icj](images/logo-icj.png)
+![logo-icj-pequeno](images/logo-icj-pequeno.png)
+Reto DidaktikApp | Grupo 5 | 2024-2025
