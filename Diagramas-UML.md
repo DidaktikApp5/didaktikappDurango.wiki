@@ -1,4 +1,4 @@
-Los diagramas UML de la aplicación son estos:
+Los diagramas UML de la aplicación son estos.
 
 ## Clases
 
