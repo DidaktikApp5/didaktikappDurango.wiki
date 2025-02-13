@@ -1,5 +1,13 @@
-El diagrama UML de la aplicación es éste:
+Los diagramas UML de la aplicación son estos:
 
-![diagrama-uml](images/diagrama-uml.png)
+El de clases:
+
+![uml-clases](images/uml-clases.png)
+
+---
+
+El de casos de uso:
+
+![uml-casos-uso](images/uml-casos-uso.png)
 
 [Volver a inicio](Home)
