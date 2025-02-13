@@ -7,5 +7,5 @@ Esta es la documentación técnica sobre la app.
 **Índice:**
 
 - [Requisitos mínimos](Requisitos-mínimos)
-- [Diagrama UML](Diagrama-UML)
+- [Diagramas UML](Diagramas-UML)
 - [Diagrama Entidad Relación](Diagrama-Entidad-Relación)
